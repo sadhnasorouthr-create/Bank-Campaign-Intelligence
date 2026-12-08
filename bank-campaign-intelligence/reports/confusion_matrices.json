@@ -1,0 +1,62 @@
+{
+  "Logistic Regression": {
+    "labels_order": [
+      "no (0)",
+      "yes (1)"
+    ],
+    "matrix": [
+      [
+        958,
+        217
+      ],
+      [
+        463,
+        595
+      ]
+    ],
+    "true_negative": 958,
+    "false_positive": 217,
+    "false_negative": 463,
+    "true_positive": 595
+  },
+  "Decision Tree": {
+    "labels_order": [
+      "no (0)",
+      "yes (1)"
+    ],
+    "matrix": [
+      [
+        789,
+        386
+      ],
+      [
+        426,
+        632
+      ]
+    ],
+    "true_negative": 789,
+    "false_positive": 386,
+    "false_negative": 426,
+    "true_positive": 632
+  },
+  "Random Forest": {
+    "labels_order": [
+      "no (0)",
+      "yes (1)"
+    ],
+    "matrix": [
+      [
+        953,
+        222
+      ],
+      [
+        394,
+        664
+      ]
+    ],
+    "true_negative": 953,
+    "false_positive": 222,
+    "false_negative": 394,
+    "true_positive": 664
+  }
+}

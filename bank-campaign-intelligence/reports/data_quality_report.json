@@ -1,0 +1,214 @@
+{
+  "n_rows": 11162,
+  "n_columns": 17,
+  "columns": [
+    "age",
+    "job",
+    "marital",
+    "education",
+    "default",
+    "balance",
+    "housing",
+    "loan",
+    "contact",
+    "day",
+    "month",
+    "duration",
+    "campaign",
+    "pdays",
+    "previous",
+    "poutcome",
+    "deposit"
+  ],
+  "dtypes": {
+    "age": "int64",
+    "job": "str",
+    "marital": "str",
+    "education": "str",
+    "default": "str",
+    "balance": "int64",
+    "housing": "str",
+    "loan": "str",
+    "contact": "str",
+    "day": "int64",
+    "month": "str",
+    "duration": "int64",
+    "campaign": "int64",
+    "pdays": "int64",
+    "previous": "int64",
+    "poutcome": "str",
+    "deposit": "str"
+  },
+  "missing_values_per_column": {
+    "age": 0,
+    "job": 0,
+    "marital": 0,
+    "education": 0,
+    "default": 0,
+    "balance": 0,
+    "housing": 0,
+    "loan": 0,
+    "contact": 0,
+    "day": 0,
+    "month": 0,
+    "duration": 0,
+    "campaign": 0,
+    "pdays": 0,
+    "previous": 0,
+    "poutcome": 0,
+    "deposit": 0
+  },
+  "total_missing_values": 0,
+  "duplicate_rows": 0,
+  "target_column": "deposit",
+  "target_distribution": {
+    "no": 5873,
+    "yes": 5289
+  },
+  "target_distribution_pct": {
+    "no": 52.62,
+    "yes": 47.38
+  },
+  "numeric_summary": {
+    "age": {
+      "count": 11162.0,
+      "mean": 41.232,
+      "std": 11.913,
+      "min": 18.0,
+      "25%": 32.0,
+      "50%": 39.0,
+      "75%": 49.0,
+      "max": 95.0
+    },
+    "balance": {
+      "count": 11162.0,
+      "mean": 1528.539,
+      "std": 3225.413,
+      "min": -6847.0,
+      "25%": 122.0,
+      "50%": 550.0,
+      "75%": 1708.0,
+      "max": 81204.0
+    },
+    "day": {
+      "count": 11162.0,
+      "mean": 15.658,
+      "std": 8.421,
+      "min": 1.0,
+      "25%": 8.0,
+      "50%": 15.0,
+      "75%": 22.0,
+      "max": 31.0
+    },
+    "campaign": {
+      "count": 11162.0,
+      "mean": 2.508,
+      "std": 2.722,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 2.0,
+      "75%": 3.0,
+      "max": 63.0
+    },
+    "pdays": {
+      "count": 11162.0,
+      "mean": 51.33,
+      "std": 108.758,
+      "min": -1.0,
+      "25%": -1.0,
+      "50%": -1.0,
+      "75%": 20.75,
+      "max": 854.0
+    },
+    "previous": {
+      "count": 11162.0,
+      "mean": 0.833,
+      "std": 2.292,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 1.0,
+      "max": 58.0
+    },
+    "duration": {
+      "count": 11162.0,
+      "mean": 371.994,
+      "std": 347.128,
+      "min": 2.0,
+      "25%": 138.0,
+      "50%": 255.0,
+      "75%": 496.0,
+      "max": 3881.0
+    }
+  },
+  "categorical_value_counts": {
+    "job": {
+      "management": 2566,
+      "blue-collar": 1944,
+      "technician": 1823,
+      "admin.": 1334,
+      "services": 923,
+      "retired": 778,
+      "self-employed": 405,
+      "student": 360,
+      "unemployed": 357,
+      "entrepreneur": 328,
+      "housemaid": 274,
+      "unknown": 70
+    },
+    "marital": {
+      "married": 6351,
+      "single": 3518,
+      "divorced": 1293
+    },
+    "education": {
+      "secondary": 5476,
+      "tertiary": 3689,
+      "primary": 1500,
+      "unknown": 497
+    },
+    "default": {
+      "no": 10994,
+      "yes": 168
+    },
+    "housing": {
+      "no": 5881,
+      "yes": 5281
+    },
+    "loan": {
+      "no": 9702,
+      "yes": 1460
+    },
+    "contact": {
+      "cellular": 8042,
+      "unknown": 2346,
+      "telephone": 774
+    },
+    "month": {
+      "may": 2824,
+      "aug": 1519,
+      "jul": 1514,
+      "jun": 1222,
+      "nov": 943,
+      "apr": 923,
+      "feb": 776,
+      "oct": 392,
+      "jan": 344,
+      "sep": 319,
+      "mar": 276,
+      "dec": 110
+    },
+    "poutcome": {
+      "unknown": 8326,
+      "failure": 1228,
+      "success": 1071,
+      "other": 537
+    }
+  },
+  "notes": [
+    "'unknown' appears as a real category in job, education, contact and poutcome; it is kept as a category, not treated as a missing value.",
+    "pdays == -1 means the client was not previously contacted.",
+    "'duration' is excluded from modelling to avoid target leakage."
+  ],
+  "pdays_minus_one_count": 8324
+}

@@ -1,0 +1,121 @@
+{
+  "input_feature_names": [
+    "age",
+    "balance",
+    "day",
+    "campaign",
+    "pdays",
+    "previous",
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "contact",
+    "month",
+    "poutcome"
+  ],
+  "numeric_features": {
+    "age": {
+      "dtype": "int64",
+      "min": 18.0,
+      "max": 95.0
+    },
+    "balance": {
+      "dtype": "int64",
+      "min": -6847.0,
+      "max": 81204.0
+    },
+    "day": {
+      "dtype": "int64",
+      "min": 1.0,
+      "max": 31.0
+    },
+    "campaign": {
+      "dtype": "int64",
+      "min": 1.0,
+      "max": 63.0
+    },
+    "pdays": {
+      "dtype": "int64",
+      "min": -1.0,
+      "max": 854.0
+    },
+    "previous": {
+      "dtype": "int64",
+      "min": 0.0,
+      "max": 58.0
+    }
+  },
+  "categorical_features": {
+    "job": [
+      "admin.",
+      "blue-collar",
+      "entrepreneur",
+      "housemaid",
+      "management",
+      "retired",
+      "self-employed",
+      "services",
+      "student",
+      "technician",
+      "unemployed",
+      "unknown"
+    ],
+    "marital": [
+      "divorced",
+      "married",
+      "single"
+    ],
+    "education": [
+      "primary",
+      "secondary",
+      "tertiary",
+      "unknown"
+    ],
+    "default": [
+      "no",
+      "yes"
+    ],
+    "housing": [
+      "no",
+      "yes"
+    ],
+    "loan": [
+      "no",
+      "yes"
+    ],
+    "contact": [
+      "cellular",
+      "telephone",
+      "unknown"
+    ],
+    "month": [
+      "apr",
+      "aug",
+      "dec",
+      "feb",
+      "jan",
+      "jul",
+      "jun",
+      "mar",
+      "may",
+      "nov",
+      "oct",
+      "sep"
+    ],
+    "poutcome": [
+      "failure",
+      "other",
+      "success",
+      "unknown"
+    ]
+  },
+  "excluded_columns": {
+    "leakage_columns": [
+      "duration"
+    ],
+    "target_column": "deposit"
+  }
+}

@@ -1,0 +1,3 @@
+# Everything needed to run the app AND the test-suite (tested with pytest 9.2.0).
+-r requirements.txt
+pytest>=7.0
